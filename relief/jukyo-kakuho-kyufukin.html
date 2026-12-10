@@ -15,9 +15,22 @@ pre{background:#f6f6f6;padding:1em;overflow-x:auto}code{background:#f0f0f0;paddi
 a{color:#0b4fa0;word-break:break-all}hr{border:none;border-top:1px solid #ccc;margin:2em 0}
 @media (prefers-color-scheme:dark){body{background:#14161a;color:#e8e8e8}blockquote,pre{background:#1e2126}code{background:#262a30}
 th,td{border-color:#444}a{color:#7db3f0}h2{border-color:#444}hr{border-color:#444}}
+.print-btn{display:inline-block;margin:0 0 1.5em;padding:.5em 1.2em;border:1px solid #888;border-radius:6px;background:transparent;color:inherit;cursor:pointer;font-size:.95em}
+.print-foot{display:none}
+@media print{
+@page{margin:15mm}
+body{background:#fff!important;color:#000!important;max-width:none;margin:0;padding:0;font-size:11pt;line-height:1.6}
+h1{font-size:16pt}h2{font-size:13pt;border-bottom:1px solid #000;break-after:avoid}h3{break-after:avoid}
+table,blockquote,pre{break-inside:avoid;background:#fff!important}
+th,td{border-color:#000}
+a{color:#000;text-decoration:none}
+.print-btn{display:none}
+.print-foot{display:block;margin-top:2em;border-top:1px solid #000;padding-top:.5em;font-size:9pt;color:#333}
+}
 </style>
 </head>
 <body>
+<button class="print-btn" onclick="window.print()">このチェックリストを印刷する</button>
 <h1>住居確保給付金 チェックリスト原稿</h1>
 <blockquote>本稿は、2026年12月11日時点の公表資料に基づく要件チェックリストです。支給の可否を判定するものではありません。最終的な判断は、お住まいの自治体の自立相談支援機関・福祉事務所設置自治体が行います。</blockquote>
 <p>正しい名称は「住居確保給付金」です（「住宅確保給付金」ではありません）。正式には「生活困窮者住居確保給付金」といい、生活困窮者自立支援法に基づく制度です。</p>
@@ -213,5 +226,6 @@ th,td{border-color:#444}a{color:#7db3f0}h2{border-color:#444}hr{border-color:#44
 <li>初版：2026年12月11日</li>
 <li>2026年12月11日：金融資産の範囲に関する留保（自治体により範囲が異なるため窓口で要確認）を冒頭近くへ前倒し。生活困窮者自立支援法第3条第3項の条文を逐語確認し、記載との一致を確認。2026年6月公布の社会福祉法等改正（令和8年法律第51号）が住居確保給付金の要件に変更を与えていないことを公式資料で確認（内容の変更なし）。</li>
 </ul>
+<div class="print-foot">手続きの解毒剤（https://procedure-antidote.pages.dev/）／最終確認日：2026-12-11／制度は自治体により運用が異なる場合があります。最終確認はお住まいの市区町村の窓口でお願いします。</div>
 </body>
 </html>
